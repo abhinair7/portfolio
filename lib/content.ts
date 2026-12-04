@@ -153,7 +153,7 @@ export const experience: ExperienceEntry[] = [
       "Deployed a fully on-premise LLM assistant (Ollama, quantized 14B) that answers purchasing questions from a deterministic evidence chain with no data leaving the network. Latency fell from 243s to 30–150ms (over 1,600x faster) with zero per-query API cost.",
       "Built the evidence-based price calibration engine behind the 2026 price-increase cycle on a reconstructed 16-year pricing history; two product managers validated the output. Also built a 16-endpoint ERP integration layer compressing the primary feed ~15x into Parquet + SQL Server.",
       "Built and shipped, in four weeks, an MCP data layer over the company's self-hosted Trac ticket system plus a self-hosted portal (Python, FastAPI, SQLite, JavaScript), with a weekly automated sync and inference kept strictly on-premise.",
-      "Controller-board supply chain (current): Altium BOMs matched by part number to SiliconExpert APIs (lifecycle, end-of-life, PCNs, alternates) and joined to ERP inventory and open POs in Python and SQL Server to flag obsolescence risk.",
+      "Built a supply chain model for controllers and boards: Altium and SiliconExpert APIs (lifecycle, end-of-life, PCNs, alternates) plus other reliable component sources, matched by part number and joined to ERP inventory and open POs in Python and SQL Server to flag obsolescence risk.",
       "On Walchem Engineering since October 2026: predictive analytics on controller data and a C# library that generates per-controller config files, with patches deployed to test controllers.",
     ],
     impacts: ["4M+ ERP Records", "~5,600 SKUs", "Double-Digit % Commitment Cut", "243s → 30–150ms", "1,777 Tests", "13 Defects + 7 Gaps Found"],
