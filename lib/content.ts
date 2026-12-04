@@ -319,6 +319,39 @@ export const projects: Project[] = [
     proprietary: true,
   },
   {
+    id: "vantage",
+    slug: "vantage",
+    name: "Vantage — Grounded Research Engine",
+    glyph: "VTG",
+    tags: ["Next.js", "TypeScript", "OpenStreetMap", "GDELT", "SEC EDGAR"],
+    problem: "Asked about a real place, general LLMs answer confidently and wrongly, because they generate an answer instead of checking.",
+    audience: "Analysts researching a site, corridor or region who need every claim sourced.",
+    tradeoff:
+      "Refuses to answer when the evidence scores below a 0.58 floor: fewer answers, but every answer it gives is cited.",
+    summary:
+      "Ask about a place and Vantage resolves it with OpenStreetMap, pulls live public data (Wikidata, news and GDELT, plus SEC EDGAR filings, USGS, NOAA and FEMA hazards and city permits on Deepen), scores the evidence and returns a brief where every claim links to its source, with an evidence ledger and a map.",
+    metrics: ["0.58 Evidence Floor", "Every Claim Cited", "12+ Public Data Sources"],
+    proprietary: false,
+    liveUrl: "https://vantage-blond-nu.vercel.app",
+    repoUrl: "https://github.com/abhinair7/vantage",
+  },
+  {
+    id: "prova",
+    slug: "prova",
+    name: "Prova.ai — Trust Layer for Professional AI",
+    glyph: "PRV",
+    tags: ["Next.js", "FastAPI", "Presidio", "NLI", "HyDE"],
+    problem: "Public AI benchmarks are contaminated and easy to game, so professionals can't tell which model is actually good at their kind of work.",
+    audience: "Professionals choosing a model for their own field, across 24 verticals from legal to engineering.",
+    tradeoff:
+      "Masks PII with Presidio and lets users bring their own API key, so real work never passes through Prova: less data for the platform, more trust from the people testing.",
+    summary:
+      "A leaderboard per profession: 127 models across 24 verticals, ranked on a 14-dimension composite index built on 11 public benchmark adapters (MMLU, SWE-Bench, GPQA Diamond and more), with an evaluation pipeline that masks PII with Presidio, flags unsupported claims with NLI checks and retrieves with HyDE. Next.js 15 front end, FastAPI back end.",
+    metrics: ["127 Models", "24 Verticals", "11 Benchmark Adapters"],
+    proprietary: false,
+    repoUrl: "https://github.com/abhinair7/prova",
+  },
+  {
     id: "gem",
     slug: "gem",
     name: "G.E.M. — Geopolitical Equilibrium Model",
@@ -337,6 +370,22 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/abhinair7/GEM",
   },
   {
+    id: "forex",
+    slug: "forex-context-engine",
+    name: "Forex Context Engine",
+    glyph: "FXC",
+    tags: ["Python", "Pydantic", "PostgreSQL", "Claude", "OpenAI"],
+    problem: "Forex data arrives from FRED, CME, CFTC, central banks and more in different shapes, and a model handed it raw has no reason to doubt its first reading.",
+    audience: "Analysts and AI agents that need market context they can audit.",
+    tradeoff:
+      "Ranks every primary hypothesis against three orthogonal alternatives before any model call: more work per run, but the model starts from a challenged view instead of a convenient one.",
+    summary:
+      "A five-node pipeline (extract, evolve, persist, validate, disprove) that turns institutional data from FRED, Tiingo, CME, CFTC, ECB, BoJ and CBOE into validated, versioned context for a pluggable Claude or OpenAI backend, with strict Pydantic v2 schemas, a PostgreSQL append-only audit trail and token and dollar cost logged on every call.",
+    metrics: ["5-Node Pipeline", "3 Alternatives per Hypothesis", "Per-Call Cost Tracking"],
+    proprietary: false,
+    repoUrl: "https://github.com/abhinair7/forex-context-engine",
+  },
+  {
     id: "forecast",
     slug: "forecasting-dashboard",
     name: "Inventory & Sales Forecasting Dashboard",
@@ -349,21 +398,6 @@ export const projects: Project[] = [
     summary:
       "Time-series and seasonal-pattern forecasting for sales and inventory, wired to Firebase for real-time updates with automated ETL behind it — built so operators could see shortfalls before they happened rather than after.",
     metrics: ["-25% Food Waste", "Automated ETL"],
-    proprietary: false,
-  },
-  {
-    id: "imdb",
-    slug: "imdb-sentiment",
-    name: "IMDB Sentiment Classifier",
-    glyph: "NLP",
-    tags: ["PyTorch", "LSTM", "TorchText"],
-    problem: "A from-scratch NLP baseline needed to be reproducible, not just accurate.",
-    audience: "A learning exercise in disciplined ML engineering.",
-    tradeoff:
-      "Prioritized a reproducible inference pipeline and TensorBoard monitoring over chasing a higher headline accuracy number.",
-    summary:
-      "Tokenized 50K reviews and trained a two-layer LSTM classifier to 86% accuracy, with TensorBoard monitoring and a reproducible inference pipeline so results could be re-run rather than trusted on assertion.",
-    metrics: ["86% Accuracy", "50K Reviews"],
     proprietary: false,
   },
 ];
