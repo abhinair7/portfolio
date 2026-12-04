@@ -17,7 +17,7 @@ export function Hero() {
         <div className="cine-overlay" />
         <div className="cine-grain" />
         <div className="cine-content">
-          <span className="cine-eyebrow reveal">Forward Deployed Engineer · 2022 → Now</span>
+          <span className="cine-eyebrow reveal">AI Engineer · Shipping software since 2022</span>
           <h1 className="cine-title reveal">
             From the frontend to the <em>frontier of AI</em>.
           </h1>

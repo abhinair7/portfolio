@@ -44,4 +44,4 @@ lib/content.ts  --->  page sections (Hero, Journey, Experience, Projects, Skills
 
 ## Contact
 
-a.nair002@umb.edu · linkedin.com/in/abhishek-nair-b64469196 · github.com/abhinair7
+abhisheknewmail7@gmail.com · linkedin.com/in/abhishek-nair-b64469196 · github.com/abhinair7

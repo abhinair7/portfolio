@@ -15,7 +15,7 @@ export function Contact() {
           <span className="eyebrow contact-eyebrow">05 — Contact</span>
           <h2 className="display">Let&apos;s build something <em>people trust</em>.</h2>
           <p className="contact-lede">
-            Open to data engineering, AI/ML engineering, analytics and digital transformation roles. Based in Boston, MA — open to relocation.
+            Open to AI Engineer, Forward Deployed and Applied AI roles, especially in physical AI and space. Based in Boston, MA — open to relocation.
           </p>
         </div>
         <div className="contact-list reveal-c">

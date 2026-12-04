@@ -4,7 +4,7 @@
 export const profile = {
   name: "Abhishek Vinod Nair",
   shortName: "Abhishek Nair",
-  discipline: "Forward Deployed Engineer",
+  discipline: "AI Engineer",
   role: "AI Engineer (Digital Transformation Specialist)",
   company: "Iwaki America",
   location: "Boston, Massachusetts",
