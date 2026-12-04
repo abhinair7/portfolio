@@ -5,24 +5,24 @@ export const profile = {
   name: "Abhishek Vinod Nair",
   shortName: "Abhishek Nair",
   discipline: "Forward Deployed Engineer",
-  role: "Digital Transformation Specialist",
+  role: "AI Engineer (Digital Transformation Specialist)",
   company: "Iwaki America",
   location: "Boston, Massachusetts",
   since: "Jun 2026",
-  experience: "4+ years",
+  experience: "Since 2022",
   focusShort: "AI Systems · Data Eng · Supply Chain",
   tagline:
-    "AI systems engineer with 4+ years shipping production software. At Iwaki America: a 16-stage planning engine over 4M+ ERP records, a Claude agent that narrates but never calculates, and on-premise LLMs where no data leaves the network.",
+    "AI engineer shipping production software since 2022. At Iwaki America I'm the only engineer on the AI program the CEO created: a 16-stage planning engine over 4M+ ERP transactions, a Claude agent that narrates but never calculates, and an on-premise assistant where no data leaves the network.",
   focus: ["AI Systems", "Data Engineering", "Supply Chain"],
   status: "Open to new roles",
-  email: "a.nair002@umb.edu",
+  email: "abhisheknewmail7@gmail.com",
   phone: "+1 (857) 339-9122",
   linkedin: "https://www.linkedin.com/in/abhishek-nair-b64469196/",
   github: "https://github.com/abhinair7",
 } as const;
 
 export const heroStats = [
-  { value: 4, suffix: "+ yrs", label: "Shipping Production Systems" },
+  { value: 1600, suffix: "x", label: "Faster On-Prem Answers" },
   { value: 4, suffix: "M+", label: "ERP Transactions Planned" },
   { value: 1777, suffix: "", label: "Automated Tests Written" },
 ] as const;
@@ -82,7 +82,7 @@ export const journey: JourneyAct[] = [
     chapter: "Chapter IV",
     years: "2026 — Now",
     title: "AI Engineering",
-    role: "Digital Transformation Specialist · Iwaki America",
+    role: "AI Engineer · Iwaki America",
     line: "Now I bring AI to that question — a 16-stage planning engine, a Claude agent that narrates but never calculates, and on-premise LLMs that turn ERP data into decisions teams trust.",
     icons: ["siPython", "siPytorch", "siOpenai", "siFastapi", "siOllama"],
     media: { type: "image", src: "/photo.jpg" },
@@ -138,7 +138,7 @@ export interface ExperienceEntry {
 export const experience: ExperienceEntry[] = [
   {
     id: "iwaki",
-    role: "Digital Transformation Specialist",
+    role: "AI Engineer (Digital Transformation Specialist)",
     company: "Iwaki America",
     logo: "/logo-iwaki-mark.png",
     start: "Jun 2026",
@@ -147,12 +147,14 @@ export const experience: ExperienceEntry[] = [
     type: "Full-time",
     bullets: [
       "Designed and deployed a 16-stage Python MRP and inventory planning engine processing 4M+ ERP transaction records and 15 years of demand history across ~5,600 SKUs, replacing a legacy Visual Basic process. Unnecessary planned purchase commitment fell by double digits while measured service level rose.",
-      "Built an agentic planning assistant on Claude with MCP tool calling over the live ERP: a deterministic pipeline where the LLM narrates and never calculates, so every figure traces to ERP output and none is invented. Now in validation with three planners ahead of IT security review.",
+      "Built an agentic planning assistant on Claude with MCP tool calling over the live ERP: a deterministic pipeline where the LLM narrates and never calculates, so every figure traces to ERP output and none is invented. Validated by three planners and now in production.",
       "Diagnosed 13 execution defects and 7 methodology gaps in the legacy planning logic and quantified the master-data debt behind them (about 60% of open purchase orders past due, 61% of plan items with no reorder point). The evidence won directors' backing for the modernization roadmap and secured ERP source access, a test instance and read-only SQL.",
       "Audited all nine endpoints of the ERP's MCP connector, ranked the gaps, fixed an undocumented ~96-row response cutoff with cursor pagination, and turned an unwired call-log endpoint into a spares-demand signal.",
       "Deployed a fully on-premise LLM assistant (Ollama, quantized 14B) that answers purchasing questions from a deterministic evidence chain with no data leaving the network. Latency fell from 243s to 30–150ms (over 1,600x faster) with zero per-query API cost.",
       "Built the evidence-based price calibration engine behind the 2026 price-increase cycle on a reconstructed 16-year pricing history; two product managers validated the output. Also built a 16-endpoint ERP integration layer compressing the primary feed ~15x into Parquet + SQL Server.",
-      "Built and shipped an MCP data layer over the company's self-hosted Trac ticket system, with inference kept strictly on-premise, plus a self-hosted web portal; the team received it well.",
+      "Built and shipped, in four weeks, an MCP data layer over the company's self-hosted Trac ticket system plus a self-hosted portal (Python, FastAPI, SQLite, JavaScript), with a weekly automated sync and inference kept strictly on-premise.",
+      "Controller-board supply chain (current): Altium BOMs matched by part number to SiliconExpert APIs (lifecycle, end-of-life, PCNs, alternates) and joined to ERP inventory and open POs in Python and SQL Server to flag obsolescence risk.",
+      "On Walchem Engineering since October 2026: predictive analytics on controller data and a C# library that generates per-controller config files, with patches deployed to test controllers.",
     ],
     impacts: ["4M+ ERP Records", "~5,600 SKUs", "Double-Digit % Commitment Cut", "243s → 30–150ms", "1,777 Tests", "13 Defects + 7 Gaps Found"],
   },
@@ -170,7 +172,7 @@ export const experience: ExperienceEntry[] = [
       "Designed and delivered 8+ hands-on labs on persistence mechanisms, exfiltration detection, and timeline reconstruction.",
       "Created mitigation-focused exercises emphasizing artifact extraction and anomaly response.",
     ],
-    impacts: ["50+ Students", "+35% Proficiency", "-40% Recovery Time"],
+    impacts: ["50+ Students", "8+ Labs", "MITRE ATT&CK"],
   },
   {
     id: "cypress",
@@ -186,7 +188,7 @@ export const experience: ExperienceEntry[] = [
       "Built Power BI dashboards with time series analysis and seasonal patterns for sales/inventory forecasting.",
       "Implemented real-time Firestore/Cloud Functions synchronization, eliminating 90% of manual data coordination.",
     ],
-    impacts: ["-25% Food Waste", "$15K+ Savings", "+40% Adoption"],
+    impacts: ["-25% Food Waste", "~$15K/yr Saved", "+40% Adoption"],
   },
   {
     id: "infosys",
@@ -214,11 +216,11 @@ export const experience: ExperienceEntry[] = [
     location: "Mumbai, India",
     type: "Full-time",
     bullets: [
-      "Gathered business requirements for an Internal Auditing Website ensuring 100% compliance alignment.",
+      "Gathered business requirements for an internal auditing platform built for regulatory compliance.",
       "Developed responsive Angular web interfaces using HTML, CSS, and TypeScript, boosting engagement by 25%.",
       "Facilitated daily Scrum meetings for 10+ cross-functional team members, reducing deployment times by 4x.",
     ],
-    impacts: ["+25% Engagement", "4x Faster Deploy", "100% Compliance"],
+    impacts: ["+25% Engagement", "4x Faster Deploy", "10+ Person Scrum"],
   },
 ];
 
@@ -252,7 +254,7 @@ export const projects: Project[] = [
     tradeoff:
       "Kept the model out of the math entirely: a 16-node deterministic pipeline computes, the LLM only narrates. Less free-form than a chatbot, but every figure traces to ERP output.",
     summary:
-      "A Claude agent with MCP tool calling over the live ERP. The deterministic pipeline does every calculation and the LLM narrates the result, so no figure is invented. In validation with three planners ahead of IT security review.",
+      "A Claude agent with MCP tool calling over the live ERP. The deterministic pipeline does every calculation and the LLM narrates the result, so no figure is invented. Validated by three planners and now in production.",
     metrics: ["16-Node Pipeline", "LLM Narrates, Never Calculates", "3-Planner Validation"],
     proprietary: true,
   },
@@ -261,14 +263,14 @@ export const projects: Project[] = [
     slug: "ticket-mcp-layer",
     name: "Ticketing MCP Data Layer",
     glyph: "MCP",
-    tags: ["MCP", "Python", "Trac", "On-Prem"],
+    tags: ["MCP", "Python", "FastAPI", "Trac", "On-Prem"],
     problem: "Support history sat in a self-hosted ticket system nobody could query in plain language.",
     audience: "Internal software and support teams.",
     tradeoff:
       "Kept inference strictly on-premise instead of calling a hosted model, trading some model capability for zero data leaving the network.",
     summary:
-      "An MCP data layer over the company's self-hosted Trac ticket system, with all inference on-premise, shipped to the team alongside a self-hosted web portal and well received.",
-    metrics: ["Shipped", "Well Received", "On-Prem Only"],
+      "An MCP data layer over the company's self-hosted Trac ticket system, with all inference on-premise and a weekly automated sync, shipped to the team in four weeks alongside a self-hosted web portal.",
+    metrics: ["Shipped in 4 Weeks", "Weekly Auto-Sync", "On-Prem Only"],
     proprietary: true,
   },
   {
@@ -346,7 +348,7 @@ export const projects: Project[] = [
       "Wired real-time Firebase updates to Power BI so forecasts stayed current — accepting more moving parts for live visibility.",
     summary:
       "Time-series and seasonal-pattern forecasting for sales and inventory, wired to Firebase for real-time updates with automated ETL behind it — built so operators could see shortfalls before they happened rather than after.",
-    metrics: ["+35% Visibility", "Automated ETL"],
+    metrics: ["-25% Food Waste", "Automated ETL"],
     proprietary: false,
   },
   {

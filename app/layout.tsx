@@ -26,23 +26,24 @@ const jetbrains = JetBrains_Mono({
 });
 
 const description =
-  "Engineer building production data, applied-AI and analytics systems on Python and Microsoft SQL Server. Digital Transformation Specialist at Iwaki America.";
+  "AI engineer building production AI agents, data pipelines and planning systems on Python, Claude and Microsoft SQL Server. AI Engineer (Digital Transformation Specialist) at Iwaki America.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-previews-psi.vercel.app"),
   title: {
-    default: `${profile.name} — Digital Transformation & AI Systems`,
+    default: `${profile.name} — AI Engineer`,
     template: `%s — ${profile.shortName}`,
   },
   description,
   keywords: [
+    "AI Engineer", "Forward Deployed Engineer", "Claude", "Model Context Protocol",
     "Digital Transformation", "AI Systems", "MRP", "Supply Chain Analytics",
     "Large Language Models", "Python", "Microsoft SQL Server", "Data Engineering",
     profile.name,
   ],
   authors: [{ name: profile.name }],
   openGraph: {
-    title: `${profile.name} — Digital Transformation & AI Systems`,
+    title: `${profile.name} — AI Engineer`,
     description,
     type: "profile",
     locale: "en_US",
