@@ -208,7 +208,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     id: "jio",
-    role: "Graduate Engineer Trainee",
+    role: "Frontend Developer",
     company: "Reliance Jio",
     logo: "/logo-jio.png",
     start: "Feb 2022",
